@@ -1,0 +1,20 @@
+[package]
+name = "deterministic-rng"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Seedable, platform-identical PRNG for deterministic game simulations"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/iron-curtain-engine/deterministic-rng"
+keywords = ["rng", "deterministic", "gamedev", "prng", "lockstep"]
+categories = ["game-development", "algorithms", "no-std"]
+authors = ["Iron Curtain contributors"]
+
+[features]
+default = ["std"]
+std = []
+alloc = []
+
+[dependencies]
+
+[dev-dependencies]
